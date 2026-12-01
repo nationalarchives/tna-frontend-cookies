@@ -5,20 +5,24 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased](https://github.com/nationalarchives/tna-frontend-cookies/compare/v0.2.1...HEAD)
+## [Unreleased](https://github.com/nationalarchives/tna-frontend-cookies/compare/v0.3.0...HEAD)
 
 ### Added
+### Changed
+### Deprecated
+### Removed
+### Fixed
+### Security
+
+## [0.3.0](https://github.com/nationalarchives/tna-frontend-cookies/compare/v0.2.1...v0.3.0) - 2026-12-01
+
 ### Changed
 
 - If no domain is set and the `window.hostname` ends with `.nationalarchives.gov.uk` then use that as the domain rather than the full hostname
 
-### Deprecated
-### Removed
 ### Fixed
 
 - Fixed `CookiesInstancable` (used by the IIFE build) singleton reuse when an existing `window.TNAFrontendCookies` instance was created via a different script context or bundle by using a shared global symbol instead of `instanceof`
-
-### Security
 
 ## [0.2.1](https://github.com/nationalarchives/tna-frontend-cookies/compare/v0.2.0...v0.2.1) - 2026-09-11
 
